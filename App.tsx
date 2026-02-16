@@ -73,7 +73,7 @@ const App: React.FC = () => {
     }
   };
 
-  const heroUrl = `input_file_4${extensions[heroExtIndex]}`;
+  const heroUrl = `/input_file_4${extensions[heroExtIndex]}`;
 
   const handleStartIntro = () => {
     const video = introVideoRef.current;

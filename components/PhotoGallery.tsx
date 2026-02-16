@@ -24,7 +24,7 @@ const GalleryItem: React.FC<{ config: typeof PHOTO_CONFIGS[0], index: number }> 
     }
   };
 
-  const currentUrl = `${config.base}${EXTENSIONS[extIndex]}`;
+  const currentUrl = `/${config.base}${EXTENSIONS[extIndex]}`;
 
   return (
     <motion.div
